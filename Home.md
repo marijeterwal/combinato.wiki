@@ -27,7 +27,7 @@ Unless you get scary error messages, you are ready to set up Combinato!
 
 ## Setting up Combinato:
 1. Navigate to the combinato folder:
-`cd combinato``
+`cd combinato-windows``
 2. Now run the setup script: <br>
 `python setup_options.py` <br>
 A line should appear starting with “Found and executed SPC binary”.
